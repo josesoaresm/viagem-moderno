@@ -1,13 +1,16 @@
 import {
-  Box,
-  Heading,
-  Flex,
-  Image,
-  SimpleGrid,
-  Text,
-  Link,
-  VStack,
+  Box, Heading, Flex, Image, SimpleGrid, Text, Link,
+  VStack, Icon,
 } from '@chakra-ui/react';
+
+import {
+  FaYoutube,
+  FaInstagram,
+  FaFacebook,
+  FaXTwitter,
+  FaLinkedin,
+  FaGithub,
+} from 'react-icons/fa6';
 
 export default function Home() {
   return (
@@ -17,25 +20,68 @@ export default function Home() {
       <Box as="header" bg="gray.800" color="white" py={6} textAlign="center">
         <Heading>VIAGENS</Heading>
 
-        <Flex justify="center" gap={4} mt={4} wrap="wrap">
+        <Flex justify="center" gap={4} mt={4}>
+
           <Link href="https://www.youtube.com/@josesoares7133" isExternal>
-            <Image src="/images/redes/logo-youtube.jpg" boxSize="30px" />
+            <Icon
+              as={FaYoutube}
+              boxSize={7}
+              color="red.500"
+              _hover={{ color: 'red.300', transform: 'scale(1.2)' }}
+              transition="0.2s"
+            />
           </Link>
+
           <Link href="https://www.instagram.com/jsm.so" isExternal>
-            <Image src="/images/redes/logo-instagram.jpg" boxSize="30px" />
+            <Icon
+              as={FaInstagram}
+              boxSize={7}
+              color="pink.400"
+              _hover={{ color: 'pink.300', transform: 'scale(1.2)' }}
+              transition="0.2s"
+            />
           </Link>
+
           <Link href="https://www.facebook.com/jose.soaresmoreira.3" isExternal>
-            <Image src="/images/redes/logo-facebook.jpg" boxSize="30px" />
+            <Icon
+              as={FaFacebook}
+              boxSize={7}
+              color="blue.500"
+              _hover={{ color: 'blue.300', transform: 'scale(1.2)' }}
+              transition="0.2s"
+            />
           </Link>
+
           <Link href="https://x.com/soaresmo" isExternal>
-            <Image src="/images/redes/logo-x.png" boxSize="30px" />
+            <Icon
+              as={FaXTwitter}
+              boxSize={7}
+              color="gray.300"
+              _hover={{ color: 'white', transform: 'scale(1.2)' }}
+              transition="0.2s"
+            />
           </Link>
+
           <Link href="https://www.linkedin.com/in/jos%C3%A9-soares-6061b8239" isExternal>
-            <Image src="/images/redes/lglinkedin.png" boxSize="30px" />
+            <Icon
+              as={FaLinkedin}
+              boxSize={7}
+              color="blue.400"
+              _hover={{ color: 'blue.300', transform: 'scale(1.2)' }}
+              transition="0.2s"
+            />
           </Link>
+
           <Link href="https://github.com/josesoaresm" isExternal>
-            <Image src="/images/redes/logo-github.jpg" boxSize="30px" />
+            <Icon
+              as={FaGithub}
+              boxSize={7}
+              color="gray.400"
+              _hover={{ color: 'white', transform: 'scale(1.2)' }}
+              transition="0.2s"
+            />
           </Link>
+
         </Flex>
       </Box>
 
