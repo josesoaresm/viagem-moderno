@@ -2,7 +2,8 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 
 // Importando as páginas
 import Home from './pages/Home';
-import Brasilia from './pages/Brasilia'; // Certifique-se de ter renomeado para B maiúsculo
+import Brasilia from './pages/Brasilia';
+import Ceara from './pages/Ceara';
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
 
         {/* Rota para a página de Brasília */}
         <Route path="/brasilia" element={<Brasilia />} />
+        <Route path="/ceara" element={<Ceara />} />
         
         {/* Aqui você vai adicionar os próximos estados conforme formos criando */}
         {/* <Route path="/ceara" element={<Ceara />} /> */}
