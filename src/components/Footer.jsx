@@ -1,7 +1,9 @@
+import { Box } from '@chakra-ui/react';
+
 export default function Footer() {
   return (
-    <Footer className="text-center py-6 bg-neutral-900 text-white">
-      São Paulo © 2025
-    </Footer>
-  )
+    <Box as="footer" textAlign="center" py={6} color="gray.500" bg="gray.50" mt={10}>
+      Soares - São Paulo - Brasil © 2025
+    </Box>
+  );
 }
