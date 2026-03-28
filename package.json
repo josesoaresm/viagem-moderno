@@ -2,7 +2,6 @@
   "name": "projeto-viagem-react",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://josesoaresm.github.io/viagem-moderno",
   "dependencies": {
     "@chakra-ui/react": "^2.8.2",
     "@emotion/react": "^11.14.0",
