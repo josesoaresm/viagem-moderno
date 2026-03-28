@@ -89,7 +89,7 @@ export default function Brasilia() {
 }
 
 // --- Componente Auxiliar para os Blocos de Conteúdo ---
-// Isso evita repetir código HTML várias vezes.
+// Isso evita repetir código HTML várias vezes..
 const SectionBox = ({ title, subtitle, text, images, carousel }) => (
   <Box bg="white" p={{ base: 4, md: 8 }} borderRadius="lg" shadow="md" w="100%">
     {/* Imagens */}
